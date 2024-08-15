@@ -1,5 +1,3 @@
-# **Code Guideline**
-
 ## **Design Principles**
 
 ### **SOLID Principles**
