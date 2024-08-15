@@ -18,16 +18,16 @@ The **Dev Guidelines** repository serves as:
 - Standards and methodologies that drive the core architecture.
 
 ### Code Guidelines
-- # Coding standards, naming conventions, and design best practices.
-- # Consistency in code style to ensure readability and maintainability.
+- Coding standards, naming conventions, and design best practices.
+- Consistency in code style to ensure readability and maintainability.
 
 ### Test Guidelines
-- # Guidelines for creating and organizing tests, including:
+- Guidelines for creating and organizing tests, including:
   - Unit tests
   - Integration tests
   - End-to-end tests
-- # Recommended tools and frameworks for testing.
-- # Strategies to maximize test coverage and minimize false positives.
+- Recommended tools and frameworks for testing.
+- Strategies to maximize test coverage and minimize false positives.
 
 ## Integration Guidelines
 - Instructions and best practices for integrating various components and services.
