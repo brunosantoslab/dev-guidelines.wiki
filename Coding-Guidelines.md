@@ -1,5 +1,3 @@
-# Coding Guidelines
-
 ## Introduction
 This wiki provides comprehensive coding guidelines to ensure code quality, maintainability, and security across our projects. It includes general coding principles as well as language-specific guidelines for Java and Python. Additionally, it covers best practices for testing.
 
@@ -10,13 +8,13 @@ This wiki provides comprehensive coding guidelines to ensure code quality, maint
 - [Testing Guidelines](#testing-guidelines)
 
 ## General Coding Guidelines
-[Link to the General Coding Guidelines page]
+https://github.com/brunosantoslab/dev-guidelines/wiki/General-Coding-Guidelines
 
-## Java-Specific Guidelines
-[Link to the Java-Specific Guidelines page]
+## Java Coding Guidelines
+https://github.com/brunosantoslab/dev-guidelines/wiki/Java-Coding-Guidelines
 
-## Python-Specific Guidelines
-[Link to the Python-Specific Guidelines page]
+## Python Coding Guidelines
+https://github.com/brunosantoslab/dev-guidelines/wiki/Python-Coding-Guidelines
 
 ## Testing Guidelines
-[Link to the Testing Guidelines page]
+https://github.com/brunosantoslab/dev-guidelines/wiki/Testing-Guidelines
