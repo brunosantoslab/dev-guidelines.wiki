@@ -1,6 +1,4 @@
-# **Tests Guideline**
-
-This guideline provides a detailed, language-agnostic approach to Unit, Contract, and Persistence tests, covering methodologies, best practices, and mocking strategies. It also emphasizes the importance of Test-Driven Development (TDD) as a foundational practice. This guide is designed to be applicable across different programming languages and frameworks, ensuring broad relevance and usability.
+These guidelines provide a detailed, language-agnostic approach to Unit, Contract, and Persistence tests, covering methodologies, best practices, and mocking strategies. They also emphasizes the importance of Test-Driven Development (TDD) as a foundational practice. This guide is designed to be applicable across different programming languages and frameworks, ensuring broad relevance and usability.
 
 ## **Test-Driven Development (TDD)**
    - **Purpose**: TDD is a software development process where tests are written before the code itself. This ensures that the code is designed to meet the requirements from the start.
