@@ -13,13 +13,25 @@ The **Dev Guidelines** repository serves as:
 
 ## What You’ll Find Here
 
-### Core Projects Documentation
+## Core Projects Documentation
 - Detailed guides and practices specific to our core services and libraries.
 - Standards and methodologies that drive the core architecture.
 
-### Integration Guidelines
+### Code Guidelines
+- # Coding standards, naming conventions, and design best practices.
+- # Consistency in code style to ensure readability and maintainability.
+
+### Test Guidelines
+- # Guidelines for creating and organizing tests, including:
+  - Unit tests
+  - Integration tests
+  - End-to-end tests
+- # Recommended tools and frameworks for testing.
+- # Strategies to maximize test coverage and minimize false positives.
+
+## Integration Guidelines
 - Instructions and best practices for integrating various components and services.
-- Common patterns
+- Common patterns and techniques to ensure smooth interoperability.
 
 ---
 
