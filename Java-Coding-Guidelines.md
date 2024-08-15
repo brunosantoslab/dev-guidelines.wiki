@@ -1,5 +1,3 @@
-# **Java Coding Guidelines**
-
 ## **Best Practices and Conventions**
 
 ### **Coding Standards**
