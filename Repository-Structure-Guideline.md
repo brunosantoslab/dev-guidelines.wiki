@@ -1,0 +1,229 @@
+## **Overview**
+
+This guideline provides a recommended structure for organizing repositories, focusing on microservices, monorepos containing multiple services, and standalone library repositories. The structure aims to follow best practices, including separation of concerns, modularity, and reusability.
+
+---
+
+## **Standalone Library Repository**
+
+### **Example: `foundation-lib/`**
+
+```plaintext
+foundation-lib/
+│
+├── src/
+│   ├── main/
+│   │   ├── java/                   # Java source files for the library
+│   │   ├── python/                 # Python source files for the library (if applicable)
+│   └── resources/                  # Configuration files for the library
+│
+├── test/                           # Test files for foundation-lib
+│   ├── java/                       # Java test files
+│   ├── python/                     # Python test files (if applicable)
+│   └── resources/                  # Configuration files for tests
+│
+└── README.md
+
+---
+
+## **Monorepo Structure for Multiple Libraries**
+
+### **Example: `commons-libs/`**
+
+```plaintext
+commons-libs/
+│
+├── document-utils/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/               # Java source files for document-utils
+│   │   │   ├── python/             # Python source files for document-utils (if applicable)
+│   │   └── resources/              # Configuration files for document-utils
+│   ├── test/
+│   │   ├── java/                   # Java test files for document-utils
+│   │   ├── python/                 # Python test files for document-utils (if applicable)
+│   │   └── resources/              # Test configuration files for document-utils
+│   └── README.md
+│
+├── document-validators/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/               # Java source files for identity-validators
+│   │   │   ├── python/             # Python source files for identity-validators (if applicable)
+│   │   └── resources/              # Configuration files for identity-validators
+│   ├── test/
+│   │   ├── java/                   # Java test files for identity-validators
+│   │   ├── python/                 # Python test files for identity-validators (if applicable)
+│   │   └── resources/              # Test configuration files for identity-validators
+│   └── README.md
+│
+├── commons-utils/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/               # Java source files for commons-utils
+│   │   │   ├── python/             # Python source files for commons-utils (if applicable)
+│   │   └── resources/              # Configuration files for commons-utils
+│   ├── test/
+│   │   ├── java/                   # Java test files for commons-utils
+│   │   ├── python/                 # Python test files for commons-utils (if applicable)
+│   │   └── resources/              # Test configuration files for commons-utils
+│   └── README.md
+│
+└── README.md                       # General README for the monorepo
+
+---
+
+## **Repository Structure for a Single Microservice**
+
+### **Example: `auth-service/`**
+
+```plaintext
+auth-service/
+│
+├── src/
+│   ├── main/
+│   │   ├── java/                   # Java source files
+│   │   │   ├── app/brunosantos/auth/
+│   │   │   │   ├── service/        # Business logic layer
+│   │   │   │   ├── model/          # Data models (e.g., User)
+│   │   │   │   ├── repository/     # Data access interfaces (DAO or Repositories)
+│   │   │   │   ├── controller/     # REST controllers
+│   │   │   │   └── config/         # Configuration files (e.g., Security settings)
+│   │   ├── python/                 # Python source files (if applicable)
+│   │   └── resources/              # Configuration files (e.g., application.properties)
+│   ├── test/
+│   │   ├── java/                   # Java test files
+│   │   │   └── app/brunosantos/auth/
+│   │   │       ├── service/        # Business logic tests
+│   │   │       ├── repository/     # Data access tests
+│   │   │       └── controller/     # REST controller tests
+│   │   ├── python/                 # Python test files (if applicable)
+│   │   └── resources/              # Configuration files for tests
+│
+├── apis/
+│   ├── rest-api/
+│   │   ├── src/main/
+│   │   │   ├── java/               # Java files specific to the REST API
+│   │   │   │   └── app/brunosantos/auth/api/rest/
+│   │   │   │       ├── controller/ # REST controllers specific to the API
+│   │   │   │       ├── dto/        # Data Transfer Objects (DTOs)
+│   │   │   │       └── exception/  # API-specific exception handling
+│   │   ├── src/test/               # Test files for the REST API
+│   │   │   ├── java/               # Java test files specific to the REST API
+│   │   ├── resources/              # Configuration files for the REST API
+│   │   ├── test/resources/         # Configuration files for testing the REST API
+│   ├── soap-api/
+│   │   ├── src/main/
+│   │   │   ├── java/               # Java files specific to the SOAP API
+│   │   │   │   └── app/brunosantos/auth/api/soap/
+│   │   │   │       ├── endpoint/   # SOAP endpoints
+│   │   │   │       └── dto/        # Data Transfer Objects (DTOs) for SOAP
+│   │   ├── src/test/               # Test files for the SOAP API
+│   │   │   ├── java/               # Java test files specific to the SOAP API
+│   │   ├── resources/
+│   │   │   └── wsdl/               # WSDL definitions for SOAP
+│   │   ├── test/resources/         # Configuration files for testing the SOAP API
+│   ├── graphql-api/                # GraphQL API (if applicable)
+│   │   ├── src/main/
+│   │   │   ├── java/               # Java files specific to the GraphQL API
+│   │   ├── src/test/               # Test files for the GraphQL API
+│   │   │   ├── java/               # Java test files specific to the GraphQL API
+│   │   ├── resources/              # Configuration files for the GraphQL API
+│   │   ├── test/resources/         # Configuration files for testing the GraphQL API
+│   ├── rpc-api/                    # Remote Procedure Call (RPC) API (if applicable)
+│   │   ├── src/main/
+│   │   │   ├── java/               # Java files specific to the RPC API
+│   │   ├── src/test/               # Test files for the RPC API
+│   │   │   ├── java/               # Java test files specific to the RPC API
+│   │   ├── resources/              # Configuration files for the RPC API
+│   │   ├── test/resources/         # Configuration files for testing the RPC API
+│
+└── README.md
+
+---
+
+## **Monorepo Structure for Multiple Services and Libraries**
+
+### **Example: `identification-core/`**
+
+```plaintext
+identification-core/
+│
+├── auth-service/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/               # Java source files
+│   │   │   ├── python/             # Python source files (if applicable)
+│   │   └── resources/              # Configuration files
+│   ├── test/                       # Test files for auth-service
+│   │   ├── java/                   # Java test files
+│   │   ├── python/                 # Python test files (if applicable)
+│   │   └── resources/              # Configuration files for tests
+│   ├── apis/
+│   │   ├── rest-api/               # REST API for auth-service
+│   │   │   ├── src/test/           # Test files for the REST API
+│   │   │   │   ├── java/           # Java test files specific to the REST API
+│   │   ├── soap-api/               # SOAP API for auth-service
+│   │   │   ├── src/test/           # Test files for the SOAP API
+│   │   │   │   ├── java/           # Java test files specific to the SOAP API
+│   │   ├── graphql-api/            # GraphQL API for auth-service
+│   │   │   ├── src/test/           # Test files for the GraphQL API
+│   │   │   │   ├── java/           # Java test files specific to the GraphQL API
+│   │   ├── rpc-api/                # RPC API for auth-service (if applicable)
+│   │   │   ├── src/test/           # Test files for the RPC API
+│   │   │   │   ├── java/           # Java test files specific to the RPC API
+│   └── README.md
+│
+├── profile-service/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/               # Java source files
+│   │   │   ├── python/             # Python source files (if applicable)
+│   │   └── resources/              # Configuration files
+│   ├── test/                       # Test files for profile-service
+│   │   ├── java/                   # Java test files
+│   │   ├── python/                 # Python test files (if applicable)
+│   │   └── resources/              # Configuration files for tests
+│   ├── apis/
+│   │   ├── rest-api/               # REST API for profile-service
+│   │   │   ├── src/test/           # Test files for the REST API
+│   │   │   │   ├── java/           # Java test files specific to the REST API
+│   │   ├── soap-api/               # SOAP API for profile-service
+│   │   │   ├── src/test/           # Test files for the SOAP API
+│   │   │   │   ├── java/           # Java test files specific to the SOAP API
+│   │   ├── graphql-api/            # GraphQL API for profile-service
+│   │   │   ├── src/test/           # Test files for the GraphQL API
+│   │   │   │   ├── java/           # Java test files specific to the GraphQL API
+│   │   ├── rpc-api/                # RPC API for profile-service (if applicable)
+│   │   │   ├── src/test/           # Test files for the RPC API
+│   │   │   │   ├── java/           # Java test files specific to the RPC API
+│   └── README.md
+│
+├── libs/
+│   ├── identity-utils/             # Utility library for identity management
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java source files
+│   │   │   ├── test/               # Test files for identity-utils
+│   │   │   │   ├── java/           # Java test files
+│   ├── identity-validators/        # Library for validation logic
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java source files
+│   │   │   ├── test/               # Test files for identity-validators
+│   │   │   │   ├── java/           # Java test files
+│   ├── commons-utils/              # Shared utility functions
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java source files
+│   │   │   ├── test/               # Test files for commons-utils
+│   │   │   │   ├── java/           # Java test files
+│
+└── README.md
+
+---
+
+**License**
+
+All content in this repository is licensed under the [Creative Commons Attribution-NonCommercial (CC BY-NC) license](https://creativecommons.org/licenses/by-nc/4.0/). This applies to any content, media, and software shared here.
+
