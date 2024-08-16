@@ -24,7 +24,7 @@ foundation-lib/
 │
 └── README.md
 
----
+```
 
 ## **Monorepo Structure for Multiple Libraries**
 
@@ -71,7 +71,7 @@ commons-libs/
 │
 └── README.md                       # General README for the monorepo
 
----
+```
 
 ## **Repository Structure for a Single Microservice**
 
@@ -140,7 +140,7 @@ auth-service/
 │
 └── README.md
 
----
+```
 
 ## **Monorepo Structure for Multiple Services and Libraries**
 
@@ -221,7 +221,7 @@ identification-core/
 │
 └── README.md
 
----
+```
 
 **License**
 
