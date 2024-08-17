@@ -223,6 +223,51 @@ identification-core/
 
 ```
 
+## **Monorepo Structure for Multiple Bots and Libraries**
+
+### **Example: `hr-bots`**
+
+```plaintext
+hr-bots/
+│
+├── job-finder-bot/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/                # Java source files for the job-finder-bot
+│   │   │   ├── python/              # Python source files for the job-finder-bot (if applicable)
+│   │   └── resources/               # Configuration files for the job-finder-bot
+│   ├── test/
+│   │   ├── java/                    # Java test files for the job-finder-bot
+│   │   ├── python/                  # Python test files for the job-finder-bot (if applicable)
+│   └── README.md                    # Specific documentation for the job-finder-bot
+│
+├── opportunity-notifier-bot/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/                # Java source files for the opportunity-notifier-bot
+│   │   └── resources/               # Configuration files for the opportunity-notifier-bot
+│   ├── test/
+│   │   ├── java/                    # Java test files for the opportunity-notifier-bot
+│   └── README.md                    # Specific documentation for the opportunity-notifier-bot
+│
+├── shared-libs/
+│   ├── logging-utils/               # Shared library for logging utilities
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/            # Java source files for logging-utils
+│   │   │   ├── test/                # Test files for the logging-utils library
+│   │   └── README.md                # Documentation for the logging-utils library
+│   ├── notification-utils/          # Shared library for notification utilities
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/            # Java source files for notification-utils
+│   │   │   ├── test/                # Test files for the notification-utils library
+│   │   └── README.md                # Documentation for the notification-utils library
+│
+└── README.md                        # General documentation for the hr-bots monorepo
+
+```
+
 **License**
 
 All content in this repository is licensed under the [Creative Commons Attribution-NonCommercial (CC BY-NC) license](https://creativecommons.org/licenses/by-nc/4.0/). This applies to any content, media, and software shared here.
