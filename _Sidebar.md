@@ -1,4 +1,4 @@
-# Pages
+# Documentation
 
 - [Home](Home)
 - [Coding Guidelines](Coding-Guidelines)
