@@ -68,8 +68,12 @@ commons-libs/
 │   │   ├── python/                 # Python test files for commons-utils (if applicable)
 │   │   └── resources/              # Test configuration files for commons-utils
 │   └── README.md
-│
-└── README.md                       # General README for the monorepo
+|   |
+├── .github/
+│   ├── workflows/
+│   │   └── release.yml             # GitHub Actions for CI/CD pipeline
+|   |
+└── README.md                      
 
 ```
 
@@ -137,18 +141,20 @@ auth-service/
 │   │   │   ├── java/               # Java test files specific to the RPC API
 │   │   ├── resources/              # Configuration files for the RPC API
 │   │   ├── test/resources/         # Configuration files for testing the RPC API
-│
+|   |
+├── .github/
+│   ├── workflows/
+│   │   └── release.yml             # GitHub Actions for CI/CD pipeline
+|   |
 └── README.md
 
 ```
 
-## **Monorepo Structure for Multiple Services and Libraries**
+## **Monorepo Structure for Multiple Services and Components**
 
 ### **Example: `identification-core/`**
 
 ```plaintext
-identification-core/
-│
 ├── auth-service/
 │   ├── src/
 │   │   ├── main/
@@ -161,17 +167,9 @@ identification-core/
 │   │   └── resources/              # Configuration files for tests
 │   ├── apis/
 │   │   ├── rest-api/               # REST API for auth-service
-│   │   │   ├── src/test/           # Test files for the REST API
-│   │   │   │   ├── java/           # Java test files specific to the REST API
 │   │   ├── soap-api/               # SOAP API for auth-service
-│   │   │   ├── src/test/           # Test files for the SOAP API
-│   │   │   │   ├── java/           # Java test files specific to the SOAP API
 │   │   ├── graphql-api/            # GraphQL API for auth-service
-│   │   │   ├── src/test/           # Test files for the GraphQL API
-│   │   │   │   ├── java/           # Java test files specific to the GraphQL API
 │   │   ├── rpc-api/                # RPC API for auth-service (if applicable)
-│   │   │   ├── src/test/           # Test files for the RPC API
-│   │   │   │   ├── java/           # Java test files specific to the RPC API
 │   └── README.md
 │
 ├── profile-service/
@@ -186,17 +184,9 @@ identification-core/
 │   │   └── resources/              # Configuration files for tests
 │   ├── apis/
 │   │   ├── rest-api/               # REST API for profile-service
-│   │   │   ├── src/test/           # Test files for the REST API
-│   │   │   │   ├── java/           # Java test files specific to the REST API
 │   │   ├── soap-api/               # SOAP API for profile-service
-│   │   │   ├── src/test/           # Test files for the SOAP API
-│   │   │   │   ├── java/           # Java test files specific to the SOAP API
 │   │   ├── graphql-api/            # GraphQL API for profile-service
-│   │   │   ├── src/test/           # Test files for the GraphQL API
-│   │   │   │   ├── java/           # Java test files specific to the GraphQL API
 │   │   ├── rpc-api/                # RPC API for profile-service (if applicable)
-│   │   │   ├── src/test/           # Test files for the RPC API
-│   │   │   │   ├── java/           # Java test files specific to the RPC API
 │   └── README.md
 │
 ├── libs/
@@ -205,24 +195,65 @@ identification-core/
 │   │   │   ├── main/
 │   │   │   │   ├── java/           # Java source files
 │   │   │   ├── test/               # Test files for identity-utils
-│   │   │   │   ├── java/           # Java test files
 │   ├── identity-validators/        # Library for validation logic
 │   │   ├── src/
 │   │   │   ├── main/
 │   │   │   │   ├── java/           # Java source files
 │   │   │   ├── test/               # Test files for identity-validators
-│   │   │   │   ├── java/           # Java test files
 │   ├── commons-utils/              # Shared utility functions
 │   │   ├── src/
 │   │   │   ├── main/
 │   │   │   │   ├── java/           # Java source files
 │   │   │   ├── test/               # Test files for commons-utils
-│   │   │   │   ├── java/           # Java test files
+│
+├── integrations/
+│   ├── external-api-adapter/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java source files for external API integration
+│   │   │   ├── test/               # Test files for external-api-adapter
+│   ├── ldap-integration/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java source files for LDAP integration
+│   │   │   ├── test/               # Test files for ldap-integration
+│
+├── adapters/
+│   ├── rest-adapter/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java source files for REST adapter
+│   │   │   ├── test/               # Test files for rest-adapter
+│   ├── grpc-adapter/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java source files for gRPC adapter
+│   │   │   ├── test/               # Test files for grpc-adapter
+│
+├── data-models/
+│   ├── user-models/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java data models for user
+│   │   │   ├── test/               # Test files for user-models
+│   ├── auth-models/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Java data models for auth
+│   │   │   ├── test/               # Test files for auth-models
+│   ├── common-models/
+│   │   ├── src/
+│   │   │   ├── main/
+│   │   │   │   ├── java/           # Common data models
+│   │   │   ├── test/               # Test files for common-models
+│
+├── .github/
+│   ├── workflows/
+│   │   └── release.yml             # GitHub Actions for CI/CD pipeline
 │
 └── README.md
 
 ```
-
 ## **Monorepo Structure for Multiple Bots and Libraries**
 
 ### **Example: `hr-bots`**
