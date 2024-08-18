@@ -297,6 +297,101 @@ hr-bots/
 │
 └── README.md                        # General documentation for the hr-bots monorepo
 
+```plaintext
+
+## **Monorepo Structure for Multiple PoCs (Proof of Concept)**
+
+/poc-lab
+├── /ai
+│   ├── /langchain4j
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   │   ├── /poc-2
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /gpt
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /transformers
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+├── /cloud-computing
+│   ├── /aws
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   │   ├── /poc-2
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /azure
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /gcp
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+├── /data-science
+│   ├── /pandas
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /numpy
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /scikit-learn
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+├── /language
+│   ├── /java
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /python
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /nodejs
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+├── /blockchain
+│   ├── /ethereum
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /hyperledger
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+│   ├── /corda
+│   │   ├── /poc-1
+│   │   │   ├── /src
+│   │   │   ├── /tests
+│   │   │   └── /docs
+└── /docs
+
 ```
 
 **License**
